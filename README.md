@@ -1,7 +1,7 @@
 ### EX 5 Information Retrieval Using Boolean Model in Python
 ### DATE: 06-12-2026
-### Name: Kavibharathi K
-### REG NO: 212224220045
+### Name: Ramesh krishnan
+### REG NO: 212224220076
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
 ### Description:
 <div align = "justify">
